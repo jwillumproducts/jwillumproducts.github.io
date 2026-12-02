@@ -222,9 +222,11 @@ To be clear about what it isn't: it doesn't upload, create or publish anything o
 
 ---
 
-# Whatnot fee calculator: your real profit per sale after fees
+# How to calculate your real profit per Whatnot sale
 
 URL: https://jwillumproducts.github.io/guides/how-to-calculate-your-real-profit-per-whatnot-sale-after-fees/
+
+**Short answer:** Your real profit per Whatnot sale is the sale price, minus commission, payment processing, what the item cost you, and your own shipping and supplies. Example (US Standard tier, 8% commission): a $50 card with $5 buyer-paid shipping loses $4.00 commission and about $1.90 processing, leaving $49.10 before item cost and postage.
 
 A card sells for $50 on a Whatnot stream and it feels like a $50 night. It isn't. Commission, payment processing, the cost of the item, shipping supplies and your own label all come out before you see profit. This guide walks through the math by hand so you can price lots with confidence.
 
@@ -1080,11 +1082,11 @@ If you post many days at once, you can import the entries as a CSV instead. If t
 
 ---
 
-# Stripe refund fees: how to record them in QuickBooks
+# Does Stripe refund processing fees? How to record refunds in QuickBooks
 
 URL: https://jwillumproducts.github.io/guides/stripe-refund-fees-how-to-record-them/
 
-**Short answer:** for standard card payments, Stripe generally does *not* return the original processing fee when you refund a charge (check Stripe's current refund documentation for your account and payment method). So the customer gets the full amount back, and the fee you paid on the original sale stays as an expense. Book the refund as Dr Refunds (or Sales returns) / Cr Stripe Clearing for the refunded amount, and leave the original fee entry as it is.
+**Short answer:** For standard card payments, Stripe generally does not return the original processing fee when you refund a charge (check Stripe's current documentation for your account). The customer gets the full amount back and the fee stays as an expense. Book the refund as Dr Refunds (or Sales returns) / Cr Stripe Clearing for the refunded amount and leave the original fee entry unchanged.
 
 ## Why it looks confusing
 
@@ -1129,27 +1131,59 @@ Related: [why your Stripe payout doesn't match the bank deposit](https://jwillum
 
 ---
 
-# Why does my QuickBooks journal entry CSV import fail, and how do I fix it?
+# QuickBooks journal entry CSV import errors: why it fails and how to fix it
 
 URL: https://jwillumproducts.github.io/guides/quickbooks-journal-entry-csv-import-errors-how-to-fix/
 
-**Short answer:** most QuickBooks Online journal entry imports fail for one of five reasons: an entry whose debits and credits don't balance, an account name that doesn't exactly match your chart of accounts, a date in the wrong format, amounts with currency symbols or thousand separators, or missing or misnamed columns. Check each journal number balances on its own, copy account names exactly from QuickBooks, and use plain numbers.
+**Short answer:** Most QuickBooks Online journal entry CSV imports fail for one of five reasons: debits and credits don't balance within a journal number, an account name doesn't exactly match your chart of accounts, the date is in the wrong format, amounts contain currency symbols or thousand separators, or required columns are missing or misnamed. Check each journal number balances on its own first.
 
-## The common errors and fixes
+## Find your error: what you see, the likely cause, the fix
 
-Problem | Fix | 
+Find the row that matches your problem, then open the detailed guide. Only “Line Account Invalid” is quoted from Intuit’s own documentation; the other rows describe the symptom, because the exact wording can vary by account.
 
-Debits ≠ credits for a journal | Group by journal number and sum debits and credits. Every journal must balance on its own, not just the whole file. | 
+What you see | Likely cause | Fix |
 
-Account not found | Copy names exactly from the chart of accounts, including spelling and sub-account format (Parent:Child). Create missing accounts first. | 
+“Line Account Invalid” | The Account Name doesn’t match your chart of accounts: a sub-account written without its parent, account numbers switched on, a stray space, or an account that doesn’t exist yet. | Write sub-accounts as Parent account:Sub account, turn account numbers off for the import and create missing accounts first. [Full “account not found” fix](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/). |
 
-Date not recognised | Use one date format that matches your QuickBooks region settings throughout the file. | 
+Import refuses a journal as unbalanced | Debits don’t equal credits within one journal number, often by a rounding cent. | Sum debits and credits per journal number; every journal must balance on its own. [Debits and credits not equal: how to fix it](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-debits-credits-not-equal-how-to-fix/). |
 
-Amount not a number | Remove currency symbols and thousand separators. Use a dot or comma decimal consistently with your settings. Watch for amounts in cents (10000 instead of 100.00). | 
+Some entries are rejected because the journal number already exists | Intuit says that if “Warn if duplicate journal number is used” is turned on, you can’t upload entries with existing numbers. | Use new journal numbers, or uncheck that preference before you import. |
 
-Columns not mapped | Include at least journal number, date, account, debit and credit columns, and map them in the import screen. | 
+A line on Accounts Receivable or Accounts Payable asks for a name | Intuit says those accounts need a vendor or customer in the Name column. | Fill the Name column on every A/R and A/P line. |
 
-Both debit and credit on one line | Put each amount on its own line: one line debit, another line credit. | 
+Date not recognised, or read as the wrong day | Mixed formats, text instead of real dates, or a format that doesn’t match your QuickBooks region. | Use one date format throughout. Check it with the free [QuickBooks journal entry import checker](https://jwillumproducts.github.io/tools/qbo-journal-entry-import-check/). |
+
+Amount not a number | Currency symbols, thousand separators, or amounts in cents (10000 instead of 100.00). | Use plain numbers with one consistent decimal separator. |
+
+Columns won’t map | Missing or misnamed columns, or no real header row. | Include Journal No., Journal Date, Account Name, Debits and Credits, then map them on the import screen. |
+
+A debit and a credit on the same line | Both amounts filled on one row. | Put each amount on its own line: one debit line, one credit line. |
+
+Import Data only offers Spreadsheet Sync | Some accounts are shown Spreadsheet Sync instead of the CSV upload. | See the Spreadsheet Sync note below. |
+
+## Which guide do you need?
+
+- Names not matching a chart of accounts: [QuickBooks journal entry import: account not found](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/).
+
+- Journals that don’t balance: [QuickBooks journal entry import: debits and credits not equal](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-debits-credits-not-equal-how-to-fix/).
+
+- Building the file in Excel or Google Sheets: [import journal entries into QuickBooks Online from Excel](https://jwillumproducts.github.io/guides/import-journal-entries-into-quickbooks-online-from-excel/).
+
+- Want to test a file before you upload it: the free [QuickBooks journal entry import checker](https://jwillumproducts.github.io/tools/qbo-journal-entry-import-check/) (runs in your browser).
+
+## What Intuit says to prepare before you import
+
+From Intuit’s [Import journal entries](https://quickbooks.intuit.com/learn-support/en-us/help-article/import-export-data-files/import-journal-entries-quickbooks-online/L4tQBwbs7_US_en_US) article (updated August 2026):
+
+- Turn account numbers off before you begin; you can turn them back on afterwards.
+
+- Journal entry line items must be a parent account. Sub-accounts need the parent name and the sub-account name separated by a colon, for example “Parent account: Sub Account”. Entering only the sub-account name causes a “Line Account Invalid” error.
+
+- The file should include Journal No., Journal Date, Account Name, Journal/Description, Debits and Credits. For Accounts Payable or Accounts Receivable lines, the Name column needs a vendor or customer.
+
+- Add any new accounts to your chart of accounts before importing.
+
+- To import classes and locations, turn on class tracking and location tracking first.
 
 ## Worked example (illustrative numbers only)
 
@@ -1164,13 +1198,26 @@ Fixed: rename Stripe Fee to the exact account name (Stripe Fees) and change 5.97
 
 ## Prevent it next month
 
-- Round each amount to two decimals *before* totalling, so rounding can't unbalance a journal.
+- Round each amount to two decimals *before* totalling, so rounding can’t unbalance a journal.
 
 - Keep a fixed list of account names and reuse it.
 
 - Test with one small journal before importing a whole month.
 
-For Stripe data specifically, see [how to record Stripe fees in a journal entry](https://jwillumproducts.github.io/guides/how-to-record-stripe-fees-in-a-quickbooks-journal-entry/) and the [full Stripe reconciliation guide](https://jwillumproducts.github.io/guides/how-to-reconcile-stripe-payouts-into-a-bookkeeping-journal-quickbooks-ready/).
+## If Import Data only offers Spreadsheet Sync
+Depending on the account, QuickBooks may show Spreadsheet Sync, an Excel and Google Sheets add-in, instead of the CSV upload. The checks above apply either way: balanced journals, exact account names and real dates. Intuit’s [journal entry import article](https://quickbooks.intuit.com/learn-support/en-us/help-article/import-export-data-files/import-journal-entries-quickbooks-online/L4tQBwbs7_US_en_US) describes the CSV route and its [Spreadsheet Sync article](https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/using-spreadsheet-sync-templates/L0uPf2fZs_US_en_US) covers the add-in.
+
+## Journals from Stripe?
+[How to export Stripe to QuickBooks as journal entries](https://jwillumproducts.github.io/guides/export-stripe-to-quickbooks-payouts-as-journal-entries/) walks through it, and [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/) ($8 one-time, offline) builds one balanced journal per day from a Stripe balance CSV. Look at your data first with the free [Stripe Payout Check](https://jwillumproducts.github.io/tools/stripeclear-journal/check/).
+
+## Related guides
+
+- [Import journal entries into QuickBooks Online from Excel (template + checklist)](https://jwillumproducts.github.io/guides/import-journal-entries-into-quickbooks-online-from-excel/)
+- [QuickBooks journal entry import: "account not found" and how to fix it](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/)
+- [QuickBooks journal entry import: debits and credits not equal](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-debits-credits-not-equal-how-to-fix/)
+- [How to set up a Stripe clearing account in QuickBooks Online](https://jwillumproducts.github.io/guides/stripe-clearing-account-quickbooks-online-setup/)
+- [Stripe deposits double counted in QuickBooks Online](https://jwillumproducts.github.io/guides/stripe-deposits-double-counted-in-quickbooks-how-to-fix/)
+- [How do I record Stripe fees in a QuickBooks journal entry?](https://jwillumproducts.github.io/guides/how-to-record-stripe-fees-in-a-quickbooks-journal-entry/)
 
 ## FAQ
 
@@ -1181,6 +1228,10 @@ For Stripe data specifically, see [how to record Stripe fees in a journal entry]
 **Which date format should I use?** Use one format consistently that matches your QuickBooks company region settings.
 
 **Can I import Stripe data straight into QuickBooks as journal entries?** Not from the raw Stripe export; it has to be grouped into balanced journals first. You can do that in a spreadsheet, or use a tool that outputs a journal CSV.
+
+**My QuickBooks only offers Spreadsheet Sync for journal entries. What changes?** Intuit says some accounts are only offered Spreadsheet Sync (part of QuickBooks Online Advanced and Accountant). The same rules apply: balanced journals, exact account names and real dates. Check the lines first, then paste them into the Journal Entries template in Spreadsheet Sync.
+
+**What does “Line Account Invalid” mean in QuickBooks?** An account on a journal line couldn't be matched. Intuit says sub-accounts must be written as “Parent account:Sub account” (entering only the sub-account name causes the error), account numbers should be turned off before importing, and any new accounts must exist in your chart of accounts first.
 
 ---
 
@@ -1244,7 +1295,7 @@ Debits 600.00 = credits 600.00, and Stripe Clearing nets to zero (300 − 9 − 
 
 URL: https://jwillumproducts.github.io/guides/stripe-refunds-and-chargebacks-bookkeeping/
 
-**Short answer:** a refund is money you chose to give back: Dr Refunds / Cr Stripe Clearing, and the original processing fee generally stays an expense. A chargeback (Stripe calls it a *dispute*) is money the card network pulls back: Stripe takes the disputed amount and usually a dispute fee from your balance. Book the amount to a separate Disputes or Chargebacks account and the fee to Stripe Fees. If you win, Stripe returns the disputed amount and you reverse the first line.
+**Short answer:** Book a Stripe refund as Dr Refunds (or Sales returns) / Cr Stripe Clearing and leave the original processing fee as an expense. Book a chargeback (a Stripe dispute) in two parts: the disputed amount to a Chargebacks account and the dispute fee to Stripe Fees. If you win, reverse the amount; whether the fee comes back depends on Stripe's rules for your country.
 
 ## Steps
 
@@ -1294,11 +1345,11 @@ More on refund fees: [Stripe refund fees: how to record them in QuickBooks](http
 
 ---
 
-# Whatnot fee calculator: how Whatnot fees are calculated
+# How much does Whatnot take? 2026 seller fees explained
 
 URL: https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/
 
-**Short answer:** Whatnot takes two fees per sale. **Commission** is a percentage of the item's sale price only. **Payment processing** is a percentage of the whole order (item plus buyer-paid shipping, plus tax where applicable) plus a fixed amount per order. Since 21 September 2026 commission is **tiered**: at the Standard tier it is 8% in most US, Canada and Australia categories (4% for Coins) and 6.67% in the UK and EU, and it drops as your 4-week sales grow. Processing is 2.9% + $0.30 in the US, Canada and Australia and 2.42% + £/€0.25 in the UK and EU, with VAT on fees.
+**Short answer:** Whatnot takes two fees per sale: commission on the item price (8% at the US Standard tier in most categories, 6.67% in the UK and EU) and payment processing on the whole order (2.9% + $0.30 in the US, Canada and Australia; 2.42% + £/€0.25 in the UK and EU), plus VAT on fees where it applies. Commission falls as your 4-week sales grow.
 
 *Fee figures below are from Whatnot's [Seller Fees and Commissions Schedule](https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-Seller-Fees-and-Commissions-Schedule) (page updated 1 November 2026, checked 15 November 2026). Since 21 September 2026 commission is tiered: the rate depends on your category and on your total sales in a 4-week period. Promotions and custom terms vary, so confirm in Seller Hub, which is the source of truth for payouts. Not affiliated with Whatnot.*
 
@@ -1384,7 +1435,7 @@ Comparing marketplaces? The free [Marketplace Fee Calculator](https://jwillumpro
 
 URL: https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/
 
-**Short answer:** QuickBooks Online matches the *Account Name* column against your chart of accounts by text. If a name differs at all (spelling, extra spaces, a sub-account without its parent, or an account that doesn't exist yet), that line can't be mapped. Copy names exactly from the chart of accounts, write sub-accounts as `Parent:Child`, and create any missing account before importing.
+**Short answer:** QuickBooks reports an account as not found when the Account Name in your CSV does not exactly match a name in your chart of accounts. Copy names from an Account List export, keep Parent:Sub accounts in full, remove stray spaces, and make sure the account exists in QuickBooks before you import again.
 
 ## Steps
 
@@ -1997,3 +2048,61 @@ The rules are the same: balanced entries, exact account names and real dates. On
 If you import journals every month (payroll summaries, Stripe or PayPal batches, accruals, year-end adjustments), our **QuickBooks Online Journal Entry Import Template** has everything above built in. You paste lines into an Excel/Google Sheets workbook, and every line shows OK or FIX with the reason: unbalanced journal, text date, account not in your list, sub-account without its parent, both sides on one line, and more. It includes an offline checker that downloads a clean CSV and splits it into parts under 1,000 rows without splitting a journal. It costs $8 one-time, with no account and no add-in. [See it on Gumroad](https://willumsen4.gumroad.com/l/qbo-journal-entry-template?utm_source=jwillum-site&utm_campaign=import-journal-entries-into-quickbooks-online-from-excel&utm_content=body). It checks the file format, not your choice of accounts; it is not accounting advice.
 
 Already have an import error? See [QuickBooks journal entry CSV import errors](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-csv-import-errors-how-to-fix/), [“account not found”](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/) and [debits and credits not equal](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-debits-credits-not-equal-how-to-fix/). Importing Stripe payouts? [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/) builds the balanced journals from a Stripe balance CSV.
+
+---
+
+# Free QuickBooks journal entry import checker (free tool)
+
+URL: https://jwillumproducts.github.io/tools/qbo-journal-entry-import-check/
+
+**Short answer:** This free tool checks a QuickBooks Online journal entry import CSV in your browser before you upload it. It tests that each journal number balances, account names match your account list (including Parent:Sub), dates and amounts use valid formats, required columns exist and the file stays under 1,000 rows. Nothing is uploaded.
+
+## What it checks
+
+- Required columns present (Journal No., Journal Date, Account Name, Debits, Credits) and a real header row (QuickBooks uses row 1 for mapping)
+- Every journal number balances on its own, to the cent, and has at least 2 lines and one date
+- Lines with both a debit and a credit, no amount, negative amounts, or more than 2 decimals
+- Amounts with $ signs, thousand separators or decimal commas; unquoted commas that shift columns
+- Dates: empty, text, spreadsheet serial numbers, impossible dates, mixed day-first and month-first formats
+- Account names: extra spaces, account numbers in front, sub-accounts without Parent:, names not in your account list (with "did you mean")
+- A/R and A/P lines without a customer or vendor in Name
+- Blank rows, duplicate header rows and files of 1,000 rows or more (QuickBooks imports less than 1,000 rows per file)
+
+## FAQ
+
+**Is my file uploaded?** No. The file is read in this browser tab. The page sends no data anywhere; you can confirm it in your browser's developer tools (Network tab).
+
+**What does the free check show?** How many errors and warnings your file has, its totals, and the full detail for the first 3 problems. The $8 template includes the offline checker that shows every problem and downloads a clean CSV.
+
+**Which columns does QuickBooks Online need?** Journal No., Journal Date, Account Name, Debits and Credits. Description, Name (customer/vendor), Class and Location are optional. Lines with the same Journal No. form one entry, and each entry must balance.
+
+**Why does QuickBooks say an account is invalid?** The name must match your chart of accounts exactly. Sub-accounts must be written Parent:Sub; using only the sub-account name gives a 'Line Account Invalid' error. Paste your account list above to check every line.
+
+**My QuickBooks only offers Spreadsheet Sync for journal entries. Does this help?** Intuit says some accounts only get Spreadsheet Sync, which is part of QuickBooks Online Advanced and Accountant. The same rules apply there: balanced entries, exact account names and real dates. Check your lines here first, then paste them into Spreadsheet Sync's Journal Entries template.
+
+**Is this affiliated with Intuit?** No. It is an independent tool. QuickBooks is a trademark of Intuit Inc.
+
+---
+
+# Free Stripe Payout Check: does your Stripe CSV tie out? (free tool)
+
+URL: https://jwillumproducts.github.io/tools/stripeclear-journal/check/
+
+A free in-browser check for a Stripe balance transactions CSV: per-category totals and whether every row ties out (gross − fee = net). It runs in your browser and nothing is uploaded. Need balanced QuickBooks journals from the same file? StripeClear Journal ($8 one-time) builds them: https://jwillumproducts.github.io/tools/stripeclear-journal/
+
+## What the check shows
+
+- Count, gross, fees and net per reporting category (or Type)
+- Rows where gross − fee doesn't equal net
+- Activity, payouts and the balance change for the period
+- A warning when the file mixes currencies
+
+## FAQ
+
+**Is my file uploaded?** No. The file is read in this browser tab with the File API. The page makes no network requests with your data; you can confirm this in your browser's developer tools.
+
+**Which Stripe export does it read?** The Balance report's itemized balance change from activity CSV (columns such as reporting_category, gross, fee, net, currency) or the Dashboard balance transactions export (Type, Amount, Fee, Net, Currency). Decimal-comma files are handled too.
+
+**What does the free check not do?** It doesn't map categories to your accounts, split by payout or export a journal. StripeClear Journal does that and creates a QuickBooks Online journal CSV.
+
+**Is this affiliated with Stripe?** No. It is an independent tool. Stripe's own reports are the source of truth.
