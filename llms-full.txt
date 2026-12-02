@@ -2106,3 +2106,17 @@ A free in-browser check for a Stripe balance transactions CSV: per-category tota
 **What does the free check not do?** It doesn't map categories to your accounts, split by payout or export a journal. StripeClear Journal does that and creates a QuickBooks Online journal CSV.
 
 **Is this affiliated with Stripe?** No. It is an independent tool. Stripe's own reports are the source of truth.
+
+---
+
+# Free Whatnot Fee Calculator (free tool)
+
+URL: https://jwillumproducts.github.io/tools/whatnot-fee-calculator/
+
+**Short answer:** Whatnot takes 8% commission on the item price in most US, Canada and Australia categories at the Standard tier (4% for Coins), plus 2.9% + $0.30 payment processing on the order total, which includes buyer shipping and tax. On a $25 sale with no shipping or tax that is $2.00 + $1.03 = $3.03, so you receive $21.97 before your own costs.
+
+This free calculator runs in your browser (nothing is uploaded, no signup). Enter the sale price, buyer shipping, buyer tax, your item cost, supplies and shipping you pay yourself. Commission, processing and VAT-on-fees rates are editable, with presets for US/CA/AU Standard, Coins and UK Standard. It shows commission, processing, total fees, net payout, profit and margin.
+
+Formula: net payout = sale price - commission - processing (- VAT on fees); profit = net payout - item cost - supplies - your own shipping. It is an independent estimate using Whatnot's public Seller Fees and Commissions Schedule (checked 15 November 2026); confirm in Seller Hub. Not affiliated with Whatnot.
+
+For inventory, every show and tiered rates for 9 markets, see the [Whatnot Seller Spreadsheet](https://jwillumproducts.github.io/tools/whatnot-profit-calculator/) ($8 one-time). Fee tiers: [how much does Whatnot take](https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/).
