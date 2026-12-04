@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skip my own visits</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#F2F2F7;color:#1C1C1E;line-height:1.5}main{max-width:520px;margin:12vh auto;padding:0 20px}.card{background:#fff;border:1px solid rgba(60,60,67,.12);border-radius:16px;padding:24px}h1{font-size:22px;margin:0 0 8px}p{color:#636366}button{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12px 20px;margin:4px 8px 4px 0;cursor:pointer;background:#007AFF;color:#fff}button.g{background:#F2F2F7;color:#007AFF}#s{font-weight:600;color:#1C1C1E}</style>
+</head>
+<body>
+<main><div class="card">
+<h1>Skip my own visits</h1>
+<p>Internal page. It sets a flag in this browser only, so GoatCounter stops counting this browser's page views and click events on jwillumproducts.github.io. This page itself is not counted. Repeat once in every browser and device you use.</p>
+<p>Status: <span id="s">checking…</span></p>
+<button id="on" type="button">Stop counting my visits</button><button id="off" type="button" class="g">Count my visits again</button>
+</div></main>
+<script>(function(){function g(i){return document.getElementById(i)}function st(){var on=false;try{on=localStorage.getItem('jw_skip_gc')==='1'}catch(e){g('s').textContent='localStorage is blocked in this browser';return}g('s').textContent=on?'Skipping: your visits are NOT counted in this browser':'Counting: your visits ARE counted in this browser'}
+g('on').onclick=function(){try{localStorage.setItem('jw_skip_gc','1');localStorage.setItem('skipgc','t')}catch(e){}st()};
+g('off').onclick=function(){try{localStorage.removeItem('jw_skip_gc');localStorage.removeItem('skipgc')}catch(e){}st()};st()})();</script>
+</body>
+</html>

@@ -56,6 +56,7 @@
 - [Stripe deposits double counted in QuickBooks Online: why it happens and how to fix it](https://jwillumproducts.github.io/guides/stripe-deposits-double-counted-in-quickbooks-how-to-fix/)
 - [QuickBooks journal entry import: debits and credits not equal, and how to fix it](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-debits-credits-not-equal-how-to-fix/)
 - [Whatnot fees 2026: commission tiers, processing and VAT](https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/)
+- [Whatnot fees in the UK: commission, processing and VAT on fees](https://jwillumproducts.github.io/guides/whatnot-fees-uk-vat-on-fees/)
 - [QuickBooks journal entry import: "account not found" and how to fix it](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/)
 - [How to make QR code name badges for an event from a spreadsheet](https://jwillumproducts.github.io/guides/how-to-make-qr-code-name-badges-for-an-event-from-a-spreadsheet/)
 - [Etsy listing CSV errors: how to check and clean your listings export](https://jwillumproducts.github.io/guides/etsy-listing-csv-errors-how-to-check-and-clean-your-listings-export/)

@@ -2120,3 +2120,43 @@ This free calculator runs in your browser (nothing is uploaded, no signup). Ente
 Formula: net payout = sale price - commission - processing (- VAT on fees); profit = net payout - item cost - supplies - your own shipping. It is an independent estimate using Whatnot's public Seller Fees and Commissions Schedule (checked 15 November 2026); confirm in Seller Hub. Not affiliated with Whatnot.
 
 For inventory, every show and tiered rates for 9 markets, see the [Whatnot Seller Spreadsheet](https://jwillumproducts.github.io/tools/whatnot-profit-calculator/) ($8 one-time). Fee tiers: [how much does Whatnot take](https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/).
+
+---
+
+# Whatnot fees in the UK: commission, processing and VAT on fees
+
+URL: https://jwillumproducts.github.io/guides/whatnot-fees-uk-vat-on-fees/
+
+**Short answer:** UK sellers pay Whatnot commission of 6.67% of the item price at the Standard tier in most categories (4.00% for Coins), plus payment processing of 2.42% of the whole order plus £0.25. If you are not VAT-registered, Whatnot adds VAT to both fees. VAT-registered sellers add their VAT number and are not charged it. Source: [Whatnot seller fees](https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees) and [Taxes on Whatnot commissions and fees](https://help.whatnot.com/hc/en-us/articles/32083195713421-Taxes-on-Whatnot-commissions-and-fees).
+
+Last updated: 4 December 2026. Figures quoted from Whatnot's official help pages (checked 4 December 2026); not tax advice; not affiliated with Whatnot; confirm in Seller Hub.
+
+## UK Standard tier
+
+- Commission: 6.67% of the item sale price (Sports, TCG, Fashion, Other Collectibles, Other); 4.00% for Coins. Shipping and buyer taxes are not included. Rates exclude VAT.
+- Payment processing: 2.42% of total order value (item, buyer-paid shipping and taxes) + £0.25 per transaction, plus VAT.
+- VAT on fees: collected by Whatnot from non-VAT-registered UK sellers at the standard rate (20% in the UK, GOV.UK); not collected from VAT-registered sellers, who add their VAT number in Seller Hub and account for VAT on the fees through the reverse charge ([Whatnot UK tax guide](https://help.whatnot.com/hc/en-us/articles/28497295534093-Whatnot-tax-guide-UK)).
+- UK tiers (four-week sales): Standard £0, Tier 1 £10,000, Tier 2 £20,000, Tier 3 £35,000, Tier 4 £50,000, Tier 5 £65,000, Tier 6 £85,000. Lowest public UK rates at Tier 6: Sports and TCG 5.25%, Other Collectibles 5.25%, Fashion 4.25%, Other 4.00%, Coins 3.50%.
+
+## Worked example in GBP (Standard tier, 20% VAT on fees, no buyer tax)
+
+| Sale (item + shipping) | Commission 6.67% | Processing 2.42% + £0.25 | VAT 20% on fees | Receive, not VAT-registered | Receive, VAT-registered |
+|---|---|---|---|---|---|
+| £10.00 + £3.00 | £0.67 | £0.56 | £0.25 | £8.52 | £8.77 |
+| £25.00 + £4.00 | £1.67 | £0.95 | £0.52 | £21.86 | £22.38 |
+| £50.00 + £5.00 | £3.34 | £1.58 | £0.98 | £44.10 | £45.08 |
+| £100.00 + £8.00 | £6.67 | £2.86 | £1.91 | £88.56 | £90.47 |
+
+## FAQ
+
+**How much does Whatnot take from UK sellers?** Commission is 6.67% of the item sale price at the Standard tier in most categories (4.00% for Coins) and falls as your four-week sales rise. Payment processing is separate: 2.42% of the total order value plus £0.25 per transaction. Whatnot adds VAT to both if you are not VAT-registered.
+
+**Does Whatnot charge VAT on its fees in the UK?** It depends on your registration. Whatnot says it collects VAT on its commissions and fees from non-VAT-registered sellers at the standard rate in their country, which is 20% in the UK. For VAT-registered UK sellers it does not collect VAT; you account for it yourself through the reverse charge in your VAT return.
+
+**Is Whatnot commission charged on shipping?** No. Whatnot calculates commission on the item sale price only; shipping and taxes paid by the buyer are not included. Payment processing is different: it is charged on the total order value, which includes buyer-paid shipping and taxes.
+
+**How much would I keep from a £50 Whatnot sale in the UK?** With a £5 shipping charge (order value £55), Standard tier, and not VAT-registered: commission £3.34, processing £1.58 and VAT on fees £0.98, so you receive £44.10 before item cost and postage. If you are VAT-registered, Whatnot charges no VAT on the fees and you receive £45.08.
+
+**Where can I see the exact fees on an order?** Whatnot says you can see the full fee breakdown on each order in Seller Hub. Treat the figures on this page as an independent estimate and confirm against Seller Hub, which is the source of truth for payouts.
+
+Free calculator with a UK Standard preset: [Whatnot Fee Calculator](https://jwillumproducts.github.io/tools/whatnot-fee-calculator/). For inventory, every show and tiered rates for 9 markets, see the [Whatnot Seller Spreadsheet](https://jwillumproducts.github.io/tools/whatnot-profit-calculator/) ($8 one-time). Other markets: [how much does Whatnot take](https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/).
