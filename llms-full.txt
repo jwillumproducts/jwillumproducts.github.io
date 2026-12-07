@@ -228,7 +228,7 @@ URL: https://jwillumproducts.github.io/guides/how-to-calculate-your-real-profit-
 
 **Short answer:** Your real profit per Whatnot sale is the sale price, minus commission, payment processing, what the item cost you, and your own shipping and supplies. Example (US Standard tier, 8% commission): a $50 card with $5 buyer-paid shipping loses $4.00 commission and about $1.90 processing, leaving $49.10 before item cost and postage.
 
-A card sells for $50 on a Whatnot stream and it feels like a $50 night. It isn't. Commission, payment processing, the cost of the item, shipping supplies and your own label all come out before you see profit. This guide walks through the math by hand so you can price lots with confidence.
+A card sells for $50 on a Whatnot stream and it feels like a $50 night. It isn't. Commission, payment processing, the cost of the item, shipping supplies and your own label all come out before you see profit. This guide walks through the math by hand so you can price lots with confidence. If you would rather skip the math for one sale, try the free [Whatnot fee calculator](https://jwillumproducts.github.io/tools/whatnot-fee-calculator/).
 
 *Fee figures below are from Whatnot's [Seller Fees and Commissions Schedule](https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-Seller-Fees-and-Commissions-Schedule) (page updated 1 November 2026, checked 15 November 2026). Since 21 September 2026 commission is tiered: the rate depends on your category and on your total sales in a 4-week period. Promotions and custom terms vary, so confirm in Seller Hub, which is the source of truth for payouts. Not affiliated with Whatnot.*
 
@@ -1023,6 +1023,14 @@ The full method is in the main guide: [How to reconcile Stripe payouts into a bo
 
 **Can I check a payout without software?** Yes. The free Stripe Payout Check on this site reads a balance CSV in your browser and shows per-category totals and whether gross minus fee equals net for every row. Nothing is uploaded.
 
+**Why do my Stripe payouts not match my bank deposits?** A Stripe payout is a net amount: Stripe adds up the charges in it and subtracts fees, refunds, disputes and adjustments before it sends the money. The bank deposit should match the payout total, not your sales figure for a day, so compare the deposit to the payout line rather than to sales.
+
+**How do I make sure all my Stripe payouts match the deposits in my bank?** Export the itemized balance transactions or the payout reconciliation report, filter by payout ID, and total gross, fee and net per category. The net total should equal the bank deposit. Book each category through a Stripe clearing account and match the deposit to the payout line (Dr Bank / Cr Clearing); if clearing does not return to zero, look for timing cutoffs or rows you skipped.
+
+**Why do my Stripe payouts never tie to the bank at month-end?** Usually timing. A payout covers charges from earlier days, Stripe reports may use a different time zone than your bank or ledger, and a refund for an old sale can be deducted from today's payout. Sales near midnight or month-end often fall in the wrong period even though the payout itself is correct.
+
+**Why don't charges minus fees and refunds match my bank payouts?** Charges minus fees and refunds only equals a payout if the same rows are in both. Disputes, adjustments, reserves, currency conversion and instant-payout fees can also change the amount, and a payout can include charges from more than one day. Filter your export by payout ID so you only total what is inside the deposit.
+
 
 ---
 
@@ -1085,6 +1093,8 @@ If you post many days at once, you can import the entries as a CSV instead. If t
 # Does Stripe refund processing fees? How to record refunds in QuickBooks
 
 URL: https://jwillumproducts.github.io/guides/stripe-refund-fees-how-to-record-them/
+
+**Direct answer:** No. Stripe's processing fees from the original transaction aren't returned when you refund a payment, and issuing the refund might itself incur a fee. The exception is a refund issued shortly after the charge that goes through as a reversal, where Stripe doesn't withhold any fees ([Stripe docs: Refund and cancel payments](https://docs.stripe.com/refunds), checked 7 December 2026).
 
 **Short answer:** For standard card payments, Stripe generally does not return the original processing fee when you refund a charge (check Stripe's current documentation for your account). The customer gets the full amount back and the fee stays as an expense. Book the refund as Dr Refunds (or Sales returns) / Cr Stripe Clearing for the refunded amount and leave the original fee entry unchanged.
 
@@ -1351,7 +1361,15 @@ URL: https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakd
 
 **Short answer:** Whatnot takes two fees per sale: commission on the item price (8% at the US Standard tier in most categories, 6.67% in the UK and EU) and payment processing on the whole order (2.9% + $0.30 in the US, Canada and Australia; 2.42% + £/€0.25 in the UK and EU), plus VAT on fees where it applies. Commission falls as your 4-week sales grow.
 
+To check a single sale, use the free [Whatnot fee calculator](https://jwillumproducts.github.io/tools/whatnot-fee-calculator/): enter the sale price, shipping and tax and it shows fees and payout.
+
 *Fee figures below are from Whatnot's [Seller Fees and Commissions Schedule](https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-Seller-Fees-and-Commissions-Schedule) (page updated 1 November 2026, checked 15 November 2026). Since 21 September 2026 commission is tiered: the rate depends on your category and on your total sales in a 4-week period. Promotions and custom terms vary, so confirm in Seller Hub, which is the source of truth for payouts. Not affiliated with Whatnot.*
+
+## What percentage does Whatnot take from sales?
+
+In the US, Whatnot's Standard-tier commission is 8% of the item price in most categories (4% for Coins), plus payment processing of 2.9% + $0.30 per order on the total order value. Commission drops as your 4-week sales grow; see [Whatnot's official seller fees page](https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees) (checked 7 December 2026).
+
+Other countries differ: Whatnot sets rates and payment processing per market, and UK and EU commission is subject to VAT. For the UK, see [Whatnot fees in the UK: commission, processing and VAT on fees](https://jwillumproducts.github.io/guides/whatnot-fees-uk-vat-on-fees/).
 
 ## Fee formula
 
@@ -1547,7 +1565,7 @@ Net effect after a win: only the 15.00 received fee stays as a cost. **If you lo
 
 - Forgetting that the dispute row reduces a later payout, so the deposit looks short. See [why your Stripe payout doesn't match your bank deposit](https://jwillumproducts.github.io/guides/stripe-payout-does-not-match-bank-deposit/).
 
-For refunds (which work differently from disputes), see [Stripe refunds and chargebacks: how to book them](https://jwillumproducts.github.io/guides/stripe-refunds-and-chargebacks-bookkeeping/) and [Stripe refund fees](https://jwillumproducts.github.io/guides/stripe-refund-fees-how-to-record-them/).
+For refunds (which work differently from disputes), see [Stripe refunds and chargebacks bookkeeping](https://jwillumproducts.github.io/guides/stripe-refunds-and-chargebacks-bookkeeping/) and [Stripe refund fees](https://jwillumproducts.github.io/guides/stripe-refund-fees-how-to-record-them/).
 
 ## FAQ
 
