@@ -889,7 +889,7 @@ Sum the rounded hours per client and project (a pivot table does this), then wor
 
 ## Doing it faster
 
-**Tracker Invoice Lines** reads a detailed Toggl, Clockify or Harvest CSV in your browser, converts the durations, groups them into one line per client and project (or task), applies your rates and gives you a Xero, Wave or generic Qty × Rate CSV. It's $8, paid once. It doesn't create PDF invoices or connect to your accounting software.
+**Tracker Invoice Lines** reads a detailed Toggl, Clockify or Harvest CSV in your browser, converts the durations, groups them into one line per client and project (or task), applies your rates and gives you a Xero, Wave or generic Qty × Rate CSV. It's $6, paid once. It doesn't create PDF invoices or connect to your accounting software.
 
 → **[Tracker Invoice Lines](https://jwillumproducts.github.io/tools/tracker-invoice-lines/)**
 
@@ -953,7 +953,7 @@ Keep the `event` hours anyway. They tell you what the flat fee really earned per
 
 ## Doing it faster
 
-**Tracker Invoice Lines** handles the hourly side. Drop in a detailed Toggl (or Clockify or Harvest) CSV and it groups billable time into invoice lines with your rate, ready for Xero, Wave or a generic Qty × Rate sheet. If prep and event are separate tasks, the Project+task grouping gives you separate lines for them. It doesn't add flat-fee lines, so add the one flat line yourself in Xero or Wave after importing. $8, paid once, runs offline.
+**Tracker Invoice Lines** handles the hourly side. Drop in a detailed Toggl (or Clockify or Harvest) CSV and it groups billable time into invoice lines with your rate, ready for Xero, Wave or a generic Qty × Rate sheet. If prep and event are separate tasks, the Project+task grouping gives you separate lines for them. It doesn't add flat-fee lines, so add the one flat line yourself in Xero or Wave after importing. $6, paid once, runs offline.
 
 → **[Tracker Invoice Lines](https://jwillumproducts.github.io/tools/tracker-invoice-lines/)**
 
@@ -1218,7 +1218,7 @@ Fixed: rename Stripe Fee to the exact account name (Stripe Fees) and change 5.97
 Depending on the account, QuickBooks may show Spreadsheet Sync, an Excel and Google Sheets add-in, instead of the CSV upload. The checks above apply either way: balanced journals, exact account names and real dates. Intuit’s [journal entry import article](https://quickbooks.intuit.com/learn-support/en-us/help-article/import-export-data-files/import-journal-entries-quickbooks-online/L4tQBwbs7_US_en_US) describes the CSV route and its [Spreadsheet Sync article](https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/using-spreadsheet-sync-templates/L0uPf2fZs_US_en_US) covers the add-in.
 
 ## Journals from Stripe?
-[How to export Stripe to QuickBooks as journal entries](https://jwillumproducts.github.io/guides/export-stripe-to-quickbooks-payouts-as-journal-entries/) walks through it, and [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/) ($8 one-time, offline) builds one balanced journal per day from a Stripe balance CSV. Look at your data first with the free [Stripe Payout Check](https://jwillumproducts.github.io/tools/stripeclear-journal/check/).
+[How to export Stripe to QuickBooks as journal entries](https://jwillumproducts.github.io/guides/export-stripe-to-quickbooks-payouts-as-journal-entries/) walks through it, and [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/) ($6 one-time, offline) builds one balanced journal per day from a Stripe balance CSV. Look at your data first with the free [Stripe Payout Check](https://jwillumproducts.github.io/tools/stripeclear-journal/check/).
 
 ## Related guides
 
@@ -2106,7 +2106,7 @@ URL: https://jwillumproducts.github.io/tools/qbo-journal-entry-import-check/
 
 URL: https://jwillumproducts.github.io/tools/stripeclear-journal/check/
 
-A free in-browser check for a Stripe balance transactions CSV: per-category totals and whether every row ties out (gross − fee = net). It runs in your browser and nothing is uploaded. Need balanced QuickBooks journals from the same file? StripeClear Journal ($8 one-time) builds them: https://jwillumproducts.github.io/tools/stripeclear-journal/
+A free in-browser check for a Stripe balance transactions CSV: per-category totals and whether every row ties out (gross − fee = net). It runs in your browser and nothing is uploaded. Need balanced QuickBooks journals from the same file? StripeClear Journal ($6 one-time) builds them: https://jwillumproducts.github.io/tools/stripeclear-journal/
 
 ## What the check shows
 

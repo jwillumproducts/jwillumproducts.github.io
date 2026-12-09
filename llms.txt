@@ -14,24 +14,24 @@
 
 ## Payments & bookkeeping
 
-- [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/): Turn a Stripe Balance Transactions CSV into a balanced QuickBooks Online journal CSV, plus a payout summary and an audit file. $8 one-time. Buy: https://willumsen4.gumroad.com/l/stripeclear-journal (Gumroad name: Stripe Balance Transactions CSV to QuickBooks Journal — Offline)
-- [BooksExport Clean](https://jwillumproducts.github.io/tools/books-export-clean/): Clean QuickBooks Online or Xero export CSVs for accountant handoff: junk rows stripped, ISO dates and normalized amounts. Not tax advice. $8 one-time. Buy: https://willumsen4.gumroad.com/l/books-export-clean (Gumroad name: QuickBooks Xero Export CSV Cleaner — Offline Accountant Handoff)
-- [Tracker Invoice Lines](https://jwillumproducts.github.io/tools/tracker-invoice-lines/): Turn a Toggl, Clockify or Harvest detailed time CSV into Xero, Wave or generic Qty × Rate invoice line CSVs. $8 one-time. Buy: https://willumsen4.gumroad.com/l/tracker-invoice-lines (Gumroad name: Toggl Clockify Harvest to Xero Wave Lines — Offline Invoice CSV)
+- [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/): Turn a Stripe Balance Transactions CSV into a balanced QuickBooks Online journal CSV, plus a payout summary and an audit file. $6 one-time. Buy: https://willumsen4.gumroad.com/l/stripeclear-journal (Gumroad name: Stripe Balance Transactions CSV to QuickBooks Journal — Offline)
+- [BooksExport Clean](https://jwillumproducts.github.io/tools/books-export-clean/): Clean QuickBooks Online or Xero export CSVs for accountant handoff: junk rows stripped, ISO dates and normalized amounts. Not tax advice. $5 one-time. Buy: https://willumsen4.gumroad.com/l/books-export-clean (Gumroad name: QuickBooks Xero Export CSV Cleaner — Offline Accountant Handoff)
+- [Tracker Invoice Lines](https://jwillumproducts.github.io/tools/tracker-invoice-lines/): Turn a Toggl, Clockify or Harvest detailed time CSV into Xero, Wave or generic Qty × Rate invoice line CSVs. $6 one-time. Buy: https://willumsen4.gumroad.com/l/tracker-invoice-lines (Gumroad name: Toggl Clockify Harvest to Xero Wave Lines — Offline Invoice CSV)
 
 ## Shopify & Etsy
 
-- [Shopify CSV Densifier](https://jwillumproducts.github.io/tools/shopify-csv-densifier/): Fill the blank order-level cells in a Shopify Orders CSV, then trim it to Pick, Pack or 3PL column presets. $8 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-csv-densifier (Gumroad name: Shopify Orders CSV Densifier — Offline Pick, Pack & 3PL Presets)
-- [Shopify Customers MailMerge](https://jwillumproducts.github.io/tools/shopify-customers-mailmerge/): Turn a Shopify Customers CSV into clean US, UK, CA, AU or generic mail-merge address columns. $8 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-customers-mailmerge (Gumroad name: Shopify Customers CSV Mail Merge — Offline US UK CA AU Packs)
-- [Etsy Listing CSV Fixer](https://jwillumproducts.github.io/tools/etsy-listing-csv-fixer/): Validate and safely clean Etsy listing export CSVs, then download a cleaned file and an issue report. $8 one-time. Buy: https://willumsen4.gumroad.com/l/etsy-listing-csv-fixer (Gumroad name: Etsy Listing Export CSV Cleaner — Offline Validate & Fix)
+- [Shopify CSV Densifier](https://jwillumproducts.github.io/tools/shopify-csv-densifier/): Fill the blank order-level cells in a Shopify Orders CSV, then trim it to Pick, Pack or 3PL column presets. $5 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-csv-densifier (Gumroad name: Shopify Orders CSV Densifier — Offline Pick, Pack & 3PL Presets)
+- [Shopify Customers MailMerge](https://jwillumproducts.github.io/tools/shopify-customers-mailmerge/): Turn a Shopify Customers CSV into clean US, UK, CA, AU or generic mail-merge address columns. $5 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-customers-mailmerge (Gumroad name: Shopify Customers CSV Mail Merge — Offline US UK CA AU Packs)
+- [Etsy Listing CSV Fixer](https://jwillumproducts.github.io/tools/etsy-listing-csv-fixer/): Validate and safely clean Etsy listing export CSVs, then download a cleaned file and an issue report. $5 one-time. Buy: https://willumsen4.gumroad.com/l/etsy-listing-csv-fixer (Gumroad name: Etsy Listing Export CSV Cleaner — Offline Validate & Fix)
 
 ## Marketplace fees & profit
 
-- [Faire Wholesale Fee & Profit Calculator](https://jwillumproducts.github.io/tools/faire-profit-calculator/): See what you keep on Faire: compare Marketplace and Direct orders, the new-retailer fee and payout speed, with bulk CSV and break-even pricing. $8 one-time. Buy: https://willumsen4.gumroad.com/l/faire-profit-calculator (Gumroad name: Faire Wholesale Fee & Profit Calculator — Offline Net After Fees)
+- [Faire Wholesale Fee & Profit Calculator](https://jwillumproducts.github.io/tools/faire-profit-calculator/): See what you keep on Faire: compare Marketplace and Direct orders, the new-retailer fee and payout speed, with bulk CSV and break-even pricing. $6 one-time. Buy: https://willumsen4.gumroad.com/l/faire-profit-calculator (Gumroad name: Faire Wholesale Fee & Profit Calculator — Offline Net After Fees)
 - [Whatnot Seller Spreadsheet](https://jwillumproducts.github.io/tools/whatnot-profit-calculator/): Excel and Google Sheets template for Whatnot sellers: inventory, shows and sales with real profit after commission, processing and VAT on fees, using the 2026 tiered commission rates for 9 markets. $8 one-time. Buy: https://willumsen4.gumroad.com/l/whatnot-profit-calculator . Free one-show Lite sheet: https://jwillumproducts.github.io/tools/whatnot-profit-calculator/Whatnot-Show-Profit-Sheet-Lite.xlsx
 
 ## Events
 
-- [Event QR Badges](https://jwillumproducts.github.io/tools/event-qr-badges/): Turn an attendee CSV into printable Avery 5395-compatible name badges and fold-up table tents with vCard QR codes. $8 one-time. Buy: https://willumsen4.gumroad.com/l/event-qr-badges (Gumroad name: Avery 5395-Compatible Name Badges & QR Table Tents from CSV — Offline)
+- [Event QR Badges](https://jwillumproducts.github.io/tools/event-qr-badges/): Turn an attendee CSV into printable Avery 5395-compatible name badges and fold-up table tents with vCard QR codes. $5 one-time. Buy: https://willumsen4.gumroad.com/l/event-qr-badges (Gumroad name: Avery 5395-Compatible Name Badges & QR Table Tents from CSV — Offline)
 
 ## Free tools
 
