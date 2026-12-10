@@ -86,7 +86,7 @@
    "url": "https://jwillumproducts.github.io/guides/how-to-reconcile-stripe-payouts-into-a-bookkeeping-journal-quickbooks-ready/",
    "mainEntityOfPage": "https://jwillumproducts.github.io/guides/how-to-reconcile-stripe-payouts-into-a-bookkeeping-journal-quickbooks-ready/",
    "datePublished": "2026-09-28",
-   "dateModified": "2026-11-09",
+   "dateModified": "2026-12-10",
    "inLanguage": "en",
    "author": {
     "@id": "https://jwillumproducts.github.io/#org"
@@ -232,7 +232,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 <nav class="links" aria-label="Main"><a href="/tools/">Tools</a><a href="/guides/">Guides</a><a href="/#faq">FAQ</a><a class="navbtn" href="https://willumsen4.gumroad.com/?utm_source=jwillum-site&amp;utm_campaign=how-to-reconcile-stripe-payouts-into-a-bookkeeping-journal-quickbooks-ready">Gumroad</a></nav></header>
 <main id="main"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides/">Guides</a></li><li aria-current="page">Reconcile Stripe Payouts into a QuickBooks Journal</li></ol></nav>
 <article class="guide"><header class="hero left"><p class="eyebrow">Free guide · JWillum products</p><h1>How to reconcile Stripe payouts into a bookkeeping journal (QuickBooks-ready)</h1><p class="lede">Reconcile Stripe payouts in QuickBooks with a clearing account and a journal entry built from a Stripe export. Step-by-step guide.</p>
-<p class="dates">Published <time datetime="2026-09-28">28 September 2026</time> · Updated <time datetime="2026-11-09">9 November 2026</time></p></header>
+<p class="dates">Published <time datetime="2026-09-28">28 September 2026</time> · Updated <time datetime="2026-12-10">10 December 2026</time></p></header>
 <div class="panel prose long"><p>Stripe deposits one lump sum into your bank, but that payout is really many charges, minus fees, minus refunds, sometimes minus a dispute. If you book the deposit as "sales", your income is understated, your fees disappear, and refunds get tangled in. Most bookkeepers fix this with a <strong>clearing account</strong> and a journal entry. This guide shows how to do it by hand from a Stripe export.</p>
 <h2>Why a clearing account works</h2>
 <p>Picture a holding account, usually called <strong>Stripe Clearing</strong>, that stands for "money Stripe is holding for me":</p>
@@ -306,6 +306,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offs
 <li>a cents vs. major units mix-up</li>
 </ul>
 <p>Compare your category totals to the Stripe Dashboard for the same range and you'll usually find the gap within minutes.</p>
+<p>New to the clearing account? <a href="/guides/stripe-clearing-account-quickbooks-online-setup/">How to set up a Stripe clearing account in QuickBooks Online</a> covers the account type and a month-end check. Selling through other platforms as well? Their reports need their own sorting first; for example, <a href="/guides/how-to-get-bandcamp-sales-into-xero-or-wave-and-why-amount-you-received-shows-0/">getting Bandcamp sales into Xero or Wave</a> explains why the "amount you received" column can show 0.</p>
 <h2>Doing it faster: StripeClear Journal</h2>
 <p>Doing this by hand every month takes a while and it's easy to make mistakes. <strong>StripeClear Journal</strong> is a single offline HTML file that does Steps 3 and 4 for you and shows the Step 5 tie-out. Drop in your Stripe balance transactions CSV, rename the five accounts to match your chart of accounts, and it builds one balanced journal per day (<code>SC-YYYY-MM-DD</code>). A tie-out panel shows charges, fees, refunds, payouts and the clearing residual.</p>
 <p>You download three files: a <strong>QBO Journal CSV</strong>, a <strong>Payout Summary</strong> (one row per payout) and a <strong>Detail Audit</strong> listing every source row and whether it was journaled. Unrecognized types are left out of the journal and flagged in the audit rather than guessed. Amount units auto-detect, with a manual override, and European comma decimals are supported. There's no Stripe API, no login and no upload: the file never leaves your computer.</p>
