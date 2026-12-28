@@ -1,37 +1,26 @@
 # JWillum products
 
-> Small offline browser tools that turn CSV exports from Stripe, QuickBooks, Xero, Shopify, Etsy, Faire, Whatnot, Toggl, Clockify and Harvest into clean files. Every tool is $8 one-time on Gumroad, runs locally in the browser, and needs no account, no subscription and no upload.
+> Small offline tools for Whatnot sellers and for Stripe → QuickBooks Online bookkeeping: a Whatnot Seller Spreadsheet ($8), a QBO Journal Entry Import Template + Checker ($8), StripeClear Journal ($6) and a Free Marketplace Fee Calculator ($0). One-time purchase on Gumroad, runs locally (browser or spreadsheet), no account, no subscription, no upload.
 
 - Website: https://jwillumproducts.github.io/
 - All tools: https://jwillumproducts.github.io/tools/
 - All guides: https://jwillumproducts.github.io/guides/
 - Store: https://willumsen4.gumroad.com/
+- About: https://jwillumproducts.github.io/about/
 - Contact: jwillum.products@gmail.com
 - The tools do not sync with Shopify, QuickBooks or Xero; they create files you import yourself.
-- Independent; not affiliated with Stripe, Shopify, Intuit, Xero, Wave, Etsy, Faire, Whatnot, Toggl, Clockify, Harvest or Avery.
-- Refunds: see each product page on Gumroad for its refund policy.
+- Independent; not affiliated with Stripe, Intuit (QuickBooks), Shopify, Etsy, Faire or Whatnot.
+- Refunds: paid tools have a 30-day refund via Gumroad.
 - Full guide text: https://jwillumproducts.github.io/llms-full.txt
 
 ## Payments & bookkeeping
 
 - [StripeClear Journal](https://jwillumproducts.github.io/tools/stripeclear-journal/): Turn a Stripe Balance Transactions CSV into a balanced QuickBooks Online journal CSV, plus a payout summary and an audit file. $6 one-time. Buy: https://willumsen4.gumroad.com/l/stripeclear-journal (Gumroad name: Stripe Balance Transactions CSV to QuickBooks Journal — Offline)
-- [BooksExport Clean](https://jwillumproducts.github.io/tools/books-export-clean/): Clean QuickBooks Online or Xero export CSVs for accountant handoff: junk rows stripped, ISO dates and normalized amounts. Not tax advice. $5 one-time. Buy: https://willumsen4.gumroad.com/l/books-export-clean (Gumroad name: QuickBooks Xero Export CSV Cleaner — Offline Accountant Handoff)
-- [Tracker Invoice Lines](https://jwillumproducts.github.io/tools/tracker-invoice-lines/): Turn a Toggl, Clockify or Harvest detailed time CSV into Xero, Wave or generic Qty × Rate invoice line CSVs. $6 one-time. Buy: https://willumsen4.gumroad.com/l/tracker-invoice-lines (Gumroad name: Toggl Clockify Harvest to Xero Wave Lines — Offline Invoice CSV)
-
-## Shopify & Etsy
-
-- [Shopify CSV Densifier](https://jwillumproducts.github.io/tools/shopify-csv-densifier/): Fill the blank order-level cells in a Shopify Orders CSV, then trim it to Pick, Pack or 3PL column presets. $5 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-csv-densifier (Gumroad name: Shopify Orders CSV Densifier — Offline Pick, Pack & 3PL Presets)
-- [Shopify Customers MailMerge](https://jwillumproducts.github.io/tools/shopify-customers-mailmerge/): Turn a Shopify Customers CSV into clean US, UK, CA, AU or generic mail-merge address columns. $5 one-time. Buy: https://willumsen4.gumroad.com/l/shopify-customers-mailmerge (Gumroad name: Shopify Customers CSV Mail Merge — Offline US UK CA AU Packs)
-- [Etsy Listing CSV Fixer](https://jwillumproducts.github.io/tools/etsy-listing-csv-fixer/): Validate and safely clean Etsy listing export CSVs, then download a cleaned file and an issue report. $5 one-time. Buy: https://willumsen4.gumroad.com/l/etsy-listing-csv-fixer (Gumroad name: Etsy Listing Export CSV Cleaner — Offline Validate & Fix)
+- [QBO Journal Entry Import Template + Checker](https://jwillumproducts.github.io/tools/qbo-journal-entry-import-check/): Excel and Google Sheets template for QuickBooks Online journal entry imports with checks on every line, plus a full offline checker with clean-CSV export. $8 one-time. Buy: https://willumsen4.gumroad.com/l/qbo-journal-entry-template (Gumroad name: QuickBooks Online Journal Entry Import Template + Checker — Excel & Google Sheets, Offline)
 
 ## Marketplace fees & profit
 
-- [Faire Wholesale Fee & Profit Calculator](https://jwillumproducts.github.io/tools/faire-profit-calculator/): See what you keep on Faire: compare Marketplace and Direct orders, the new-retailer fee and payout speed, with bulk CSV and break-even pricing. $6 one-time. Buy: https://willumsen4.gumroad.com/l/faire-profit-calculator (Gumroad name: Faire Wholesale Fee & Profit Calculator — Offline Net After Fees)
 - [Whatnot Seller Spreadsheet](https://jwillumproducts.github.io/tools/whatnot-profit-calculator/): Excel and Google Sheets template for Whatnot sellers: inventory, shows and sales with real profit after commission, processing and VAT on fees, using the 2026 tiered commission rates for 9 markets. $8 one-time. Buy: https://willumsen4.gumroad.com/l/whatnot-profit-calculator . Free one-show Lite sheet: https://jwillumproducts.github.io/tools/whatnot-profit-calculator/Whatnot-Show-Profit-Sheet-Lite.xlsx
-
-## Events
-
-- [Event QR Badges](https://jwillumproducts.github.io/tools/event-qr-badges/): Turn an attendee CSV into printable Avery 5395-compatible name badges and fold-up table tents with vCard QR codes. $5 one-time. Buy: https://willumsen4.gumroad.com/l/event-qr-badges (Gumroad name: Avery 5395-Compatible Name Badges & QR Table Tents from CSV — Offline)
 
 ## Free tools
 
@@ -58,15 +47,5 @@
 - [Whatnot fees 2026: commission tiers, processing and VAT](https://jwillumproducts.github.io/guides/whatnot-fee-calculator-fees-breakdown/)
 - [Whatnot fees in the UK: commission, processing and VAT on fees](https://jwillumproducts.github.io/guides/whatnot-fees-uk-vat-on-fees/)
 - [QuickBooks journal entry import: "account not found" and how to fix it](https://jwillumproducts.github.io/guides/quickbooks-journal-entry-import-account-not-found-how-to-fix/)
-- [How to make QR code name badges for an event from a spreadsheet](https://jwillumproducts.github.io/guides/how-to-make-qr-code-name-badges-for-an-event-from-a-spreadsheet/)
-- [Etsy listing CSV errors: how to check and clean your listings export](https://jwillumproducts.github.io/guides/etsy-listing-csv-errors-how-to-check-and-clean-your-listings-export/)
 - [Whatnot fee calculator: your real profit per sale after fees](https://jwillumproducts.github.io/guides/how-to-calculate-your-real-profit-per-whatnot-sale-after-fees/)
-- [How to fill the blank rows in a Shopify orders CSV export (for pick and pack lists)](https://jwillumproducts.github.io/guides/how-to-fill-the-blank-rows-in-a-shopify-orders-csv-export-for-pick-and-pack-lists/)
-- [How to clean a QuickBooks Online or Xero export before sending it to your accountant](https://jwillumproducts.github.io/guides/how-to-clean-a-quickbooks-online-or-xero-export-before-sending-it-to-your-accountant/)
-- [How to turn a Shopify customer export into a mail merge address list](https://jwillumproducts.github.io/guides/how-to-turn-a-shopify-customer-export-into-a-mail-merge-address-list/)
-- [How to turn Toggl, Clockify or Harvest time entries into Xero or Wave invoice lines](https://jwillumproducts.github.io/guides/how-to-turn-toggl-clockify-or-harvest-time-entries-into-xero-or-wave-invoice-lines/)
-- [How to calculate your Faire wholesale fees and real profit per order](https://jwillumproducts.github.io/guides/how-to-calculate-your-faire-wholesale-fees-and-real-profit-per-order/)
-- [How to get Bandcamp sales into Xero or Wave (and why "amount you received" shows 0)](https://jwillumproducts.github.io/guides/how-to-get-bandcamp-sales-into-xero-or-wave-and-why-amount-you-received-shows-0/)
 - [How to reconcile Shopify Payments payouts to bank deposits](https://jwillumproducts.github.io/guides/how-to-reconcile-shopify-payments-payouts-to-bank-deposits/)
-- [How to convert Toggl or Clockify durations to decimal hours for invoicing](https://jwillumproducts.github.io/guides/how-to-convert-toggl-or-clockify-durations-to-decimal-hours-for-invoicing/)
-- [How to bill flat-fee plus hourly work from Toggl time entries](https://jwillumproducts.github.io/guides/how-to-bill-flat-fee-plus-hourly-work-from-toggl-time-entries/)
